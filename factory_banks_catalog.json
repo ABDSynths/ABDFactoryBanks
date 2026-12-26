@@ -69,6 +69,15 @@
       "sha256": "040cd541725d903f522cedb7788dd380582bee0ffc5c2914fe17a5db8c9e3810",
       "localDevFallbackRel": "ABDRU220/Roland_U110_U220.abdbank",
       "artifactUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/factory-banks-v1/Roland_U110_U220.abdbank"
+    },
+    {
+      "productId": "abdrsys1m",
+      "modelFolder": "ABDRSYS1M",
+      "fileName": "Roland_System1m.abdbank",
+      "tier": "light",
+      "sizeBytes": 11986,
+      "sha256": "cd023093f0531db64dc59355cde20c0e4bc7fa867fd7b10d939b56f43ada5647",
+      "seedRelPath": "light/ABDRSYS1M/Roland_System1m.abdbank"
     }
   ]
 }
