@@ -16,8 +16,8 @@
       "modelFolder": "ABDRMC303",
       "fileName": "mc303_va_synthetic.abdbank",
       "tier": "light",
-      "sizeBytes": 3985,
-      "sha256": "20cc5cb847880ee9f3389cd58a10f4c45afcb9ad080ea6899e91dfbc54280b9b",
+      "sizeBytes": 22724,
+      "sha256": "471eeea61116866740ef245fa4e5d9bfad0198813bd790243f3ce456e66e36b7",
       "seedRelPath": "light/ABDRMC303/mc303_va_synthetic.abdbank"
     },
     {
@@ -35,8 +35,8 @@
       "modelFolder": "ABDRMT32",
       "fileName": "Roland_CM32L_V102.abdbank",
       "tier": "heavy",
-      "sizeBytes": 5280202,
-      "sha256": "a8b74ca202af2d88994bb624bbfcf8c70387c93bab233c5ac1f2baa6b9338132",
+      "sizeBytes": 5276862,
+      "sha256": "4f61bb8e71608697f2c97cfc029a5dc996de02b3ce5b0ebf3659a70d8fa9da3c",
       "localDevFallbackRel": "ABDRMT32/Roland_CM32L_V102.abdbank",
       "artifactUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/factory-banks-v1/Roland_CM32L_V102.abdbank"
     },
@@ -55,8 +55,8 @@
       "modelFolder": "ABDRJV880",
       "fileName": "Roland_JV880.abdbank",
       "tier": "heavy",
-      "sizeBytes": 9369345,
-      "sha256": "8c12f9f9537d73a55cd6ddc432ba7d3eda36c8976234f277269e4158313c131f",
+      "sizeBytes": 9240152,
+      "sha256": "6e4ec6ea98e2d53b4329d30d7fb0eeffaa755e32843c5a1128b0b0ebfc236d37",
       "localDevFallbackRel": "ABDRJV880/Roland_JV880.abdbank",
       "artifactUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/factory-banks-v1/Roland_JV880.abdbank"
     },
