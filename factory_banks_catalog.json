@@ -408,6 +408,18 @@
       "sizeBytes": 21061,
       "sha256": "ce7efcf510c9b0c5cb072eab10e80d8ead6dd45935ae382f13d86fb3d7e34f5d",
       "seedRelPath": "light/ABDRSYS1M/Roland_System1m.abdbank"
+    },
+    {
+      "productId": "abdrsys8",
+      "modelFolder": "ABDRSYS8",
+      "fileName": "Roland_System8.abdbank",
+      "tier": "light",
+      "sizeBytes": 35150,
+      "sha256": "2f062ebbd52dc240bba647bc3a3a4c6a8fc8eb02f7e65b7e93cfd13e619770b0",
+      "seedRelPath": "light/ABDRSYS8/Roland_System8.abdbank",
+      "role": "primary",
+      "redistributable": true,
+      "origin": "Semilla VA sintetica clean-room ABDRSYS8 (< 50 KB)"
     }
   ]
 }
