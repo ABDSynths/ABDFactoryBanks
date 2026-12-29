@@ -93,18 +93,6 @@
       "origin": "Semilla Factory Roland U-110/U-220"
     },
     {
-      "productId": "abdrsys1m",
-      "modelFolder": "ABDRSYS1M",
-      "fileName": "Roland_System1m.abdbank",
-      "tier": "light",
-      "sizeBytes": 11986,
-      "sha256": "cd023093f0531db64dc59355cde20c0e4bc7fa867fd7b10d939b56f43ada5647",
-      "seedRelPath": "light/ABDRSYS1M/Roland_System1m.abdbank",
-      "role": "primary",
-      "redistributable": true,
-      "origin": "Semilla Factory Roland SYSTEM-1m (< 2 MB)"
-    },
-    {
       "productId": "abdrmc303",
       "modelFolder": "ABDRMC303",
       "fileName": "roland_mc303.abdbank",
@@ -411,6 +399,15 @@
       "origin": "Libreria sampler Northstar_Drumscapes_Vol1 (solo-local, no redistribuible)",
       "sizeBytes": 5396015,
       "sha256": "0d3a47d6853f58e9e2cadaacff40d390d1e12aae86eedea2a63af5a3ebc7814b"
+    },
+    {
+      "productId": "abdrsys1m",
+      "modelFolder": "ABDRSYS1M",
+      "fileName": "Roland_System1m.abdbank",
+      "tier": "light",
+      "sizeBytes": 21061,
+      "sha256": "ce7efcf510c9b0c5cb072eab10e80d8ead6dd45935ae382f13d86fb3d7e34f5d",
+      "seedRelPath": "light/ABDRSYS1M/Roland_System1m.abdbank"
     }
   ]
 }
