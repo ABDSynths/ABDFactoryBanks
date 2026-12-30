@@ -407,7 +407,10 @@
       "tier": "light",
       "sizeBytes": 21061,
       "sha256": "ce7efcf510c9b0c5cb072eab10e80d8ead6dd45935ae382f13d86fb3d7e34f5d",
-      "seedRelPath": "light/ABDRSYS1M/Roland_System1m.abdbank"
+      "seedRelPath": "light/ABDRSYS1M/Roland_System1m.abdbank",
+      "role": "primary",
+      "redistributable": true,
+      "origin": "Semilla VA sintetica clean-room ABDRSYS1M (< 50 KB)"
     },
     {
       "productId": "abdrsys8",
