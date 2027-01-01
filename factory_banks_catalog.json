@@ -423,6 +423,18 @@
       "role": "primary",
       "redistributable": true,
       "origin": "Semilla VA sintetica clean-room ABDRSYS8 (< 50 KB)"
+    },
+    {
+      "productId": "abdomtrx6k",
+      "modelFolder": "ABDOMtrx6k",
+      "fileName": "Oberheim_Matrix6000.abdbank",
+      "tier": "light",
+      "sizeBytes": 17622,
+      "sha256": "1294a270e62865ea9f36b96c0363537d95ef522c7c1fa948acb90473fde23cc2",
+      "seedRelPath": "light/ABDOMtrx6k/Oberheim_Matrix6000.abdbank",
+      "role": "primary",
+      "redistributable": true,
+      "origin": "Semilla VA sintetica clean-room ABDOMtrx6k (< 50 KB)"
     }
   ]
 }
